@@ -10,6 +10,7 @@ for significant features:
 6. make pull request to merge with dev
 
 for small cosmetic changes:
+
 1. create local feature branch
 2. make changes
 3. commit changes to local feature branch
