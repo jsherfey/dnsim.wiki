@@ -1,6 +1,7 @@
 Workflow for collaboration:
 
 for significant features:
+
 1. create issue
 2. create feature branch on origin
 3. make changes
