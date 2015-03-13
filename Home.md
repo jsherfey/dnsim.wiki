@@ -1,6 +1,7 @@
 ## Welcome to the dnsim wiki!
 
-
+- Initial development workflow (in progress)
+  - [Development workflow](https://github.com/jsherfey/dnsim/wiki/development-workflow)
 
 - Meetings:
   - [Meeting001 2015_02_05 Thu](https://github.com/jsherfey/dnsim/wiki/Meeting001-2015_02_05-Thu)
