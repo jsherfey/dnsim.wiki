@@ -1,3 +1,4 @@
+- attending: Salva Ardid, Jason Sherfey, Austin Soplata
 - DNSim dev (todo)
     - merge salva's codegen branch with dev (inspect/compare each function)
     - create new feature branch off updated dev for the following changes:
